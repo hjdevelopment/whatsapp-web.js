@@ -20,7 +20,7 @@ class Broadcast extends Base {
          * @type {object}
          */
         this.id = Base._normalizeId(data.id);
-        
+
         /**
          * Unix timestamp of last status
          * @type {number}

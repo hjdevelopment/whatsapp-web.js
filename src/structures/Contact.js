@@ -27,7 +27,7 @@ class Contact extends Base {
          * @type {ContactId}
          */
         this.id = Base._normalizeId(data.id);
-        
+
         /**
          * Contact's phone number
          * @type {string}

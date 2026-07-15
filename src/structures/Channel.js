@@ -30,7 +30,7 @@ class Channel extends Base {
          * @type {ChannelId}
          */
         this.id = Base._normalizeId(data.id);
-        
+
         /**
          * Title of the channel
          * @type {string}

@@ -20,7 +20,6 @@ class Base {
         return data;
     }
 
-
     /**
      * Normalizes a WhatsApp ID object so that `_serialized` is always defined.
      * WhatsApp Web changed `_serialized` to `$1` in July 2026. This ensures
